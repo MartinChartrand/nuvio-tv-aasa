@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "BKG9M45R4V.ca.chartrand.NuvioATV",
+        "paths": ["/infuse-done", "/infuse-error"]
+      }
+    ]
+  }
+}
